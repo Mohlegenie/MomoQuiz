@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Quel est le plus petit pays d'Afrique ?",  
+    "options": ["Seychelles", "Djibouti", "Gambie", "Comores"],  
+    "answer": "Seychelles"
+  },
+  {
+    "question": "Quel pays possède le plus de frontières en Afrique ?",  
+    "options": ["République Démocratique du Congo", "Soudan", "Tanzanie", "Éthiopie"],  
+    "answer": "République Démocratique du Congo"
+  },
+  {
+    "question": "Quel pays africain est entièrement enclavé dans un autre ?",  
+    "options": ["Lesotho", "Eswatini", "Botswana", "Togo"],  
+    "answer": "Lesotho"
+  },
+  {
+    "question": "Quelle est la capitale du Nigeria ?",  
+    "options": ["Lagos", "Kano", "Abuja", "Kaduna"],  
+    "answer": "Abuja"
+  },
+  {
+    "question": "Le mont Kilimandjaro se situe dans :",  
+    "options": ["Kenya", "Tanzanie", "Ouganda", "Rwanda"],  
+    "answer": "Tanzanie"
+  },
+  {
+    "question": "Quel pays possède le plus grand désert de sable du monde ?",  
+    "options": ["Algérie", "Arabie Saoudite", "Australie", "Libye"],  
+    "answer": "Algérie"
+  },
+  {
+    "question": "Quelle est la capitale du Ghana ?",  
+    "options": ["Accra", "Kumasi", "Tamale", "Cape Coast"],  
+    "answer": "Accra"
+  },
+  {
+    "question": "Quel pays possède la plus grande population d'Afrique ?",  
+    "options": ["Égypte", "Nigeria", "Éthiopie", "Afrique du Sud"],  
+    "answer": "Nigeria"
+  },
+  {
+    "question": "Quel est le plus grand lac d’Afrique ?",  
+    "options": ["Lac Tanganyika", "Lac Tchad", "Lac Victoria", "Lac Malawi"],  
+    "answer": "Lac Victoria"
+  },
+  {
+    "question": "Dans quel pays se trouve le fleuve Niger ?",  
+    "options": ["Mali", "Guinée", "Nigeria", "Tous les précédents"],  
+    "answer": "Tous les précédents"
+  },
+  {
+    "question": "La capitale du Maroc est :",  
+    "options": ["Casablanca", "Marrakech", "Rabat", "Agadir"],  
+    "answer": "Rabat"
+  },
+  {
+    "question": "Quel pays a pour capitale Khartoum ?",  
+    "options": ["Soudan du Sud", "Soudan", "Tchad", "Érythrée"],  
+    "answer": "Soudan"
+  },
+  {
+    "question": "Quel pays possède l’île de Zanzibar ?",  
+    "options": ["Mozambique", "Kenya", "Tanzanie", "Somalie"],  
+    "answer": "Tanzanie"
+  },
+  {
+    "question": "Quel pays est surnommé le 'pays des mille collines' ?",  
+    "options": ["Rwanda", "Burundi", "Ouganda", "Éthiopie"],  
+    "answer": "Rwanda"
+  },
+  {
+    "question": "Quel est le pays africain le plus visité ?",  
+    "options": ["Afrique du Sud", "Tunisie", "Égypte", "Maroc"],  
+    "answer": "Maroc"
+  },
+  {
+    "question": "Le fleuve le plus long d’Afrique est :",  
+    "options": ["Congo", "Niger", "Zambèze", "Nil"],  
+    "answer": "Nil"
+  },
+  {
+    "question": "Quelle est la capitale du Mozambique ?",  
+    "options": ["Maputo", "Beira", "Nampula", "Quelimane"],  
+    "answer": "Maputo"
+  },
+  {
+    "question": "Quel pays africain possède le plus grand nombre d’îles ?",  
+    "options": ["Madagascar", "Cap-Vert", "Seychelles", "Mozambique"],  
+    "answer": "Seychelles"
+  },
+  {
+    "question": "Dans quel pays se trouve le désert du Kalahari ?",  
+    "options": ["Angola", "Botswana", "Zambie", "Tanzanie"],  
+    "answer": "Botswana"
+  },
+  {
+    "question": "Quelle est la capitale du Niger ?",  
+    "options": ["Niamey", "Zinder", "Maradi", "Agadez"],  
+    "answer": "Niamey"
+  }
+]

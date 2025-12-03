@@ -1,0 +1,61 @@
+[
+  { "question": "Combien font 7 × 8 ?", "options": ["48", "54", "56", "64"], "answer": "56" },
+  { "question": "Quelle est la racine carrée de 144 ?", "options": ["10", "11", "12", "13"], "answer": "12" },
+  { "question": "Résoudre : 15 + 27 =", "options": ["32", "42", "44", "48"], "answer": "42" },
+  { "question": "Quel est le résultat de 81 ÷ 9 ?", "options": ["8", "9", "7", "6"], "answer": "9" },
+  { "question": "Quelle est la valeur de π arrondie ?", "options": ["3.14", "3.41", "3.21", "3.44"], "answer": "3.14" },
+
+  { "question": "Résoudre : 120 ÷ 6", "options": ["15", "18", "20", "22"], "answer": "20" },
+  { "question": "Combien font 9 × 9 ?", "options": ["72", "81", "99", "89"], "answer": "81" },
+  { "question": "Résoudre : 5²", "options": ["10", "15", "20", "25"], "answer": "25" },
+  { "question": "Combien font 13 + 24 ?", "options": ["35", "37", "38", "39"], "answer": "37" },
+  { "question": "Résoudre : 19 − 7", "options": ["11", "12", "13", "14"], "answer": "12" },
+
+  { "question": "Combien font 3 × 14 ?", "options": ["42", "38", "39", "48"], "answer": "42" },
+  { "question": "Résoudre : 64 ÷ 8", "options": ["7", "8", "9", "6"], "answer": "8" },
+  { "question": "Quel est le triple de 12 ?", "options": ["24", "30", "36", "40"], "answer": "36" },
+  { "question": "Combien font 50% de 200 ?", "options": ["50", "75", "100", "150"], "answer": "100" },
+  { "question": "Résoudre : 8³", "options": ["512", "256", "128", "1024"], "answer": "512" },
+
+  { "question": "Quelle est la racine carrée de 81 ?", "options": ["7", "8", "9", "10"], "answer": "9" },
+  { "question": "Résoudre : 100 ÷ 4", "options": ["20", "25", "30", "40"], "answer": "25" },
+  { "question": "Combien font 14 × 6 ?", "options": ["84", "76", "80", "90"], "answer": "84" },
+  { "question": "Résoudre : 55 − 19", "options": ["34", "35", "36", "37"], "answer": "36" },
+  { "question": "Combien font 3 × 18 ?", "options": ["54", "56", "48", "52"], "answer": "54" },
+
+  { "question": "Combien font 2 + 2 × 2 ?", "options": ["4", "6", "8", "10"], "answer": "6" },
+  { "question": "Résoudre : 5 × (3 + 2)", "options": ["10", "15", "20", "25"], "answer": "25" },
+  { "question": "Le double de 37 est :", "options": ["64", "70", "72", "74"], "answer": "74" },
+  { "question": "La moitié de 98 est :", "options": ["42", "46", "48", "49"], "answer": "49" },
+  { "question": "Le quart de 60 est :", "options": ["10", "12", "15", "20"], "answer": "15" },
+
+  { "question": "Combien font 12 × 12 ?", "options": ["124", "144", "132", "154"], "answer": "144" },
+  { "question": "Résoudre : 90 ÷ 5", "options": ["15", "16", "17", "18"], "answer": "18" },
+  { "question": "Résoudre : 7 × 11", "options": ["77", "71", "72", "79"], "answer": "77" },
+  { "question": "Quelle est la racine carrée de 256 ?", "options": ["14", "15", "16", "18"], "answer": "16" },
+  { "question": "Résoudre : 200 − 125", "options": ["65", "70", "75", "80"], "answer": "75" },
+
+  { "question": "Combien font 4³ ?", "options": ["16", "32", "64", "128"], "answer": "64" },
+  { "question": "Résoudre : 3 × 17", "options": ["51", "57", "60", "45"], "answer": "51" },
+  { "question": "Quel est le triple de 15 ?", "options": ["25", "30", "45", "50"], "answer": "45" },
+  { "question": "Combien font 25% de 200 ?", "options": ["25", "40", "50", "60"], "answer": "50" },
+  { "question": "Résoudre : 5 × 16", "options": ["75", "80", "85", "90"], "answer": "80" },
+
+  { "question": "Résoudre : 11 × 11", "options": ["111", "121", "131", "141"], "answer": "121" },
+  { "question": "Résoudre : 14²", "options": ["144", "196", "216", "176"], "answer": "196" },
+  { "question": "Quelle est la racine carrée de 169 ?", "options": ["11", "12", "13", "14"], "answer": "13" },
+  { "question": "Résoudre : 3 × (10 + 5)", "options": ["15", "30", "45", "60"], "answer": "45" },
+  { "question": "Résoudre : 18 × 5", "options": ["80", "85", "90", "95"], "answer": "90" },
+
+  { "question": "Combien font 72 ÷ 8 ?", "options": ["7", "8", "9", "10"], "answer": "9" },
+  { "question": "Quel est le double de 128 ?", "options": ["200", "240", "250", "256"], "answer": "256" },
+  { "question": "Combien font 6 × 14 ?", "options": ["72", "74", "84", "96"], "answer": "84" },
+  { "question": "Résoudre : 150 ÷ 3", "options": ["40", "45", "50", "55"], "answer": "50" },
+  { "question": "Résoudre : 3 + 3 × 3", "options": ["6", "9", "12", "15"], "answer": "12" },
+
+  { "question": "Combien font 100 − 37 ?", "options": ["53", "60", "63", "67"], "answer": "63" },
+  { "question": "Combien font 40% de 250 ?", "options": ["90", "95", "100", "110"], "answer": "100" },
+  { "question": "Résoudre : 2³", "options": ["4", "6", "8", "10"], "answer": "8" },
+  { "question": "Résoudre : 45 + 55", "options": ["90", "95", "100", "110"], "answer": "100" },
+  { "question": "Résoudre : 9 × 13", "options": ["99", "108", "117", "118"], "answer": "117" }
+]

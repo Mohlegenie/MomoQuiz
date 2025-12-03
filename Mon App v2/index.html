@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MomoQuiz</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+
+    <!-- iPhone PWA -->
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+
+    <!-- ChartJS pour l'historique -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+
+  <body>
+    <!-- PAGE ACCUEIL -->
+    <section id="home" class="page active">
+      <h1 class="title">MomoQuiz</h1>
+
+      <h2>Sélectionne une catégorie</h2>
+
+      <div class="categories">
+        <button class="category-btn" data-category="maths">📘 Maths</button>
+        <button class="category-btn" data-category="geo">🗺️ Géographie</button>
+        <button class="category-btn" data-category="culture">
+          🎭 Culture générale
+        </button>
+        <button class="category-btn" data-category="general">⭐ Général</button>
+        <button class="category-btn" data-category="cyber">🛡️ Cyber</button>
+        <button class="category-btn" data-category="football">
+          ⚽ Football
+        </button>
+      </div>
+
+      <div class="options">
+        <label>⏳ Temps par question :</label>
+        <select id="timerSelect">
+          <option value="10">10s</option>
+          <option value="20">20s</option>
+          <option value="30">30s</option>
+          <option value="0">Désactivé</option>
+        </select>
+
+        <label>🎓 Mode :</label>
+        <select id="modeSelect">
+          <option value="normal">Normal</option>
+          <option value="exam">Examen</option>
+        </select>
+      </div>
+
+      <button id="startQuiz">Commencer</button>
+    </section>
+
+    <!-- PAGE QUIZ -->
+    <section id="quiz" class="page">
+      <h2 id="questionText">Question...</h2>
+
+      <div id="timer" class="timer"></div>
+
+      <div id="answers"></div>
+
+      <button id="nextQuestion" class="hidden">Suivant</button>
+    </section>
+
+    <!-- PAGE RESULTATS -->
+    <section id="result" class="page">
+      <h2>Résultat</h2>
+      <p id="scoreText"></p>
+      <button onclick="goTo('home')">Retour</button>
+    </section>
+
+    <!-- PAGE HISTORIQUE -->
+    <section id="history" class="page">
+      <h2>Historique</h2>
+      <canvas id="historyChart"></canvas>
+      <button onclick="clearHistory()">Effacer l'historique</button>
+    </section>
+
+    <!-- MENU BAS STYLE iPHONE -->
+    <nav class="bottom-menu">
+      <button onclick="goTo('home')">🏠</button>
+      <button onclick="goTo('history')">📊</button>
+      <button onclick="installPWA()">⬇️</button>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>

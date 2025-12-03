@@ -1,0 +1,55 @@
+{
+  "category": "Cyber",
+  "questions": [
+    {
+      "question": "Que signifie VPN ?",
+      "choices": ["Virtual Private Network", "Virtual Public Node", "Verified Private Network", "Virtual Protected Net"],
+      "answer": 0
+    },
+    {
+      "question": "Quel est le but principal d'un pare-feu (firewall) ?",
+      "choices": ["Sauvegarder les fichiers", "Filtrer le trafic réseau", "Accélérer Internet", "Stopper les virus"],
+      "answer": 1
+    },
+    {
+      "question": "Quel est le type d’attaque consistant à submerger un serveur de requêtes ?",
+      "choices": ["Injection SQL", "DDoS", "Phishing", "Bruteforce"],
+      "answer": 1
+    },
+    {
+      "question": "Un mot de passe fort doit contenir :",
+      "choices": ["Uniquement des lettres", "Lettres, chiffres et symboles", "Seulement des chiffres", "Seulement des majuscules"],
+      "answer": 1
+    },
+    {
+      "question": "Quel malware demande une rançon ?",
+      "choices": ["Ransomware", "Trojan", "Spyware", "Worm"],
+      "answer": 0
+    },
+    {
+      "question": "Que signifie HTTPS ?",
+      "choices": ["HyperText Transfer Protocol Secure", "High Transfer Text Protocol", "Hyper Transport Text Program", "HyperText Tracking System"],
+      "answer": 0
+    },
+    {
+      "question": "Le phishing consiste à :",
+      "choices": ["Voler un appareil", "Usurper une identité pour voler des infos", "Coder un virus", "Pirater un réseau WiFi"],
+      "answer": 1
+    },
+    {
+      "question": "Quel outil sert à analyser le trafic réseau ?",
+      "choices": ["Wireshark", "Photoshop", "Unity", "Blender"],
+      "answer": 0
+    },
+    {
+      "question": "Tor permet de :",
+      "choices": ["Télécharger des jeux", "Naviguer anonymement", "Augmenter la vitesse Internet", "Créer une base de données"],
+      "answer": 1
+    },
+    {
+      "question": "Une clé RSA est utilisée pour :",
+      "choices": ["Le chiffrement", "Le montage vidéo", "La création d’images", "La modification d'applications"],
+      "answer": 0
+    }
+  ]
+}

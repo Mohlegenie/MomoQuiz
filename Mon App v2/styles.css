@@ -1,0 +1,199 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.4s, color 0.4s;
+}
+
+/* THEME LIGHT / DARK */
+:root {
+    --bg: #f2f2f5;
+    --card: rgba(255,255,255,0.35);
+    --text: #111;
+    --glass: rgba(255,255,255,0.25);
+    --border: rgba(255,255,255,0.4);
+}
+
+.dark {
+    --bg: #0d0d0f;
+    --card: rgba(30,30,35,0.4);
+    --text: #f1f1f1;
+    --glass: rgba(40,40,50,0.2);
+    --border: rgba(255,255,255,0.1);
+}
+
+/* GLOBAL PAGES */
+.page {
+    display: none;
+    padding: 20px;
+    animation: fade 0.3s ease;
+    padding-bottom: 80px;
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    background: linear-gradient(45deg, #3498db, #8e44ad);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* CATEGORY BUTTONS */
+.categories {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.category-btn {
+    padding: 15px;
+    background: var(--glass);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    color: var(--text);
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-btn:hover {
+    transform: scale(1.05);
+}
+
+/* OPTIONS */
+.options {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+select {
+    padding: 10px;
+    background: var(--glass);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    color: var(--text);
+}
+
+/* BUTTONS */
+button {
+    padding: 12px 15px;
+    margin-top: 15px;
+    width: 100%;
+    background: linear-gradient(45deg, #3498db, #9b59b6);
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* QUIZ */
+#questionText {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#answers button {
+    width: 100%;
+    text-align: left;
+    margin-top: 10px;
+    background: var(--glass);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.correct {
+    background: #2ecc71 !important;
+    color: white !important;
+}
+
+.wrong {
+    background: #e74c3c !important;
+    color: white !important;
+}
+
+/* TIMER */
+.timer {
+    font-size: 22px;
+    margin-bottom: 10px;
+    text-align: right;
+    font-weight: bold;
+}
+
+/* MENU BAS STYLE iPHONE */
+.bottom-menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 70px;
+    width: 100%;
+    background: var(--glass);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.bottom-menu button {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--text);
+    width: auto;
+    padding: 0;
+    transform: scale(1);
+    transition: 0.2s;
+}
+
+.bottom-menu button:active {
+    transform: scale(0.8);
+}
+
+/* HISTORIQUE */
+#historyChart {
+    width: 100% !important;
+    max-height: 350px;
+}
+
+/* DARK MODE TOGGLE (si utilisé) */
+.dark-toggle {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    background: var(--glass);
+    border: 1px solid var(--border);
+    font-size: 18px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+}

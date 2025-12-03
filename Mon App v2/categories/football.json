@@ -1,0 +1,55 @@
+{
+  "category": "Football",
+  "questions": [
+    {
+      "question": "Quel pays a remporté la Coupe du Monde 2018 ?",
+      "choices": ["Brésil", "France", "Allemagne", "Argentine"],
+      "answer": 1
+    },
+    {
+      "question": "Qui est le meilleur buteur de l'histoire du football ?",
+      "choices": ["Messi", "Ronaldo", "Pelé", "Bican"],
+      "answer": 3
+    },
+    {
+      "question": "Quel club est surnommé ‘Les Reds’ ?",
+      "choices": ["Arsenal", "Liverpool", "Chelsea", "Manchester City"],
+      "answer": 1
+    },
+    {
+      "question": "Qui a gagné le Ballon d'Or 2023 ?",
+      "choices": ["Haaland", "Messi", "Mbappé", "Lewandowski"],
+      "answer": 1
+    },
+    {
+      "question": "Quelle équipe a remporté la CAN 2022 ?",
+      "choices": ["Égypte", "Sénégal", "Cameroun", "Algérie"],
+      "answer": 1
+    },
+    {
+      "question": "Quel joueur est surnommé 'El Fenomeno' ?",
+      "choices": ["Cristiano Ronaldo", "Ronaldo Nazário", "Ronaldinho", "Neymar"],
+      "answer": 1
+    },
+    {
+      "question": "Le FC Barcelone joue au stade :",
+      "choices": ["Santiago Bernabéu", "Camp Nou", "Parc des Princes", "San Siro"],
+      "answer": 1
+    },
+    {
+      "question": "Qui a marqué la main de Dieu ?",
+      "choices": ["Messi", "Ronaldinho", "Maradona", "Zidane"],
+      "answer": 2
+    },
+    {
+      "question": "Quel joueur a marqué le plus de buts en une année (record) ?",
+      "choices": ["Ronaldo", "Messi", "Mbappé", "Suarez"],
+      "answer": 1
+    },
+    {
+      "question": "Quel pays a organisé la Coupe du Monde 2022 ?",
+      "choices": ["Qatar", "USA", "Australie", "Russie"],
+      "answer": 0
+    }
+  ]
+}
